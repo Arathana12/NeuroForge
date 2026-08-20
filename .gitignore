@@ -1,0 +1,131 @@
+# ------------------------------------------
+# Environment & Secrets (Never commit secrets)
+# ------------------------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.jks
+*.crt
+
+# ------------------------------------------
+# Dependency & Package Managers
+# ------------------------------------------
+node_modules/
+jspm_packages/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+
+# ------------------------------------------
+# Build & Distribution Outputs
+# ------------------------------------------
+# Frontend / Node
+dist/
+dist-ssr/
+build/
+out/
+.output/
+.vinxi/
+.tanstack/
+.nitro/
+.next/
+.nuxt/
+.cache/
+.wrangler/
+.dev.vars
+
+# Java / Maven
+target/
+bin/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ------------------------------------------
+# Logs & Diagnostic Files
+# ------------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# ------------------------------------------
+# Coverage & Testing
+# ------------------------------------------
+coverage/
+.nyc_output/
+*.lcov
+.clinic/
+.pytest_cache/
+
+# ------------------------------------------
+# IDEs & Editor Configuration
+# ------------------------------------------
+# JetBrains / IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Eclipse / STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Visual Studio & Windows Tools
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ------------------------------------------
+# Operating System Files
+# ------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ------------------------------------------
+# Docker Local Overrides
+# ------------------------------------------
+docker-compose.override.yml
